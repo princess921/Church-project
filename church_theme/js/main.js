@@ -141,37 +141,11 @@
             }
         }
 
-        class Dropdown {
-    constructor(dropdownElement) {
-        this.dropdown = dropdownElement;
-        this.button = this.dropdown.querySelector('button');
-        this.content = this.dropdown.querySelector('.dropdown-content');
-        this.timeout = null;
-
-        this.button.addEventListener('mouseenter', () => this.show());
-        this.dropdown-content.addEventListener('mouseleave', () => this.hide());
-    }
-
-    show() {
-        clearTimeout(this.timeout);
-        this.content.classList.remove('hidden');
-    }
-
-    hide() {
-        this.timeout = setTimeout(() => {
-            this.content.classList.add('hidden');
-        }, 200); // 200ms delay before hiding
-    }
-}
-
         // Initialize all components when DOM is loaded
         document.addEventListener('DOMContentLoaded', () => {
             new MobileMenu('mobile-menu-button', 'mobile-menu');
             new Carousel('carousel-container', '.carousel-item');
             new DateTimeDisplay();
-            new Weather();
+            new WeatherDisplay();
             new BibleQuotes();
-
-            const dropdowns = document.querySelectorAll('.js-dropdown');
-            dropdowns.forEach(dropdown => new Dropdown(dropdown));
         });

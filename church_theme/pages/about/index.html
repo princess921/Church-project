@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CHMS - About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Top Navigation Bar -->
+    <div class="bg-gray-800 text-white text-sm">
+        <div class="container mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mb-2 md:mb-0">
+                <div class="flex items-center">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    <span class="text-xs sm:text-sm">+1 (555) 123-4567</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-envelope mr-2"></i>
+                    <span class="text-xs sm:text-sm">info@chms.org</span>
+                </div>
+                <div class="flex items-center space-x-3 ml-0 md:ml-4">
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <div class="relative">
+                    <select class="bg-gray-700 text-white px-2 py-1 rounded text-xs focus:outline-none">
+                        <option>English</option>
+                        <option>Español</option>
+                        <option>Français</option>
+                        <option>中文</option>
+                    </select>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="hover:text-gray-300 text-xs sm:text-sm">Login</a>
+                    <span class="text-gray-400">|</span>
+                    <a href="#" class="hover:text-gray-300 text-xs sm:text-sm">Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex items-center">
+            <div class="text-2xl font-bold text-gray-800">CHMS</div>
+            <div class="hidden md:flex flex-grow justify-center space-x-8">
+                <a href="../../index.html" class="text-gray-700 hover:text-blue-600 font-medium">Home</a>
+                <div class="relative group">
+                    <button class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                        About <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-md rounded-md mt-1 py-2 w-48 z-50">
+                        <a href="./history.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Our History</a>
+                        <a href="./beliefs.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Our Beliefs</a>
+                        <a href="./leadership.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Leadership</a>
+                        <a href="./mission.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Mission & Vision</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <button class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                        Activities <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-md rounded-md mt-1 py-2 w-48 z-50">
+                        <a href="../activities/index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Youth Ministry</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Women's Fellowship</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Men's Ministry</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Community Outreach</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Bible Study Groups</a>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <button class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                        Sermons <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="absolute hidden group-hover:block bg-white shadow-md rounded-md mt-1 py-2 w-48 z-50">
+                        <a href="../sermons/index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Video Sermons</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Audio Sermons</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Sermon Books</a>
+                        <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Sermon Series</a>
+                    </div>
+                </div>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Give</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+            </div>
+            <div class="md:hidden ml-auto">
+                <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Section -->
+    <main class="container mx-auto px-4 py-12">
+        <h1 class="text-4xl font-bold text-center my-10">About Us</h1>
+        <p class="text-lg text-center">Content for the about page goes here.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white pt-12 pb-6 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CHMS</h3>
+                    <p class="text-gray-300">Community of Hope Ministries is a place of worship, fellowship, and spiritual growth for all people.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="../../index.html" class="text-gray-300 hover:text-white">Home</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">About Us</a></li>
+                        <li><a href="../activities/index.html" class="text-gray-300 hover:text-white">Ministries</a></li>
+                        <li><a href="../sermons/index.html" class="text-gray-300 hover:text-white">Sermons</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Events</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+                    <address class="text-gray-300 not-italic">
+                        <p class="mb-2">123 Faith Avenue</p>
+                        <p class="mb-2">Achimota, Accra</p>
+                        <p class="mb-2">Phone: (555) 123-4567</p>
+                        <p>Email: info@chms.org</p>
+                    </address>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Service Times</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>Sunday Worship: 10:00 AM</li>
+                        <li>Bible Study: Wed 7:00 PM</li>
+                        <li>Prayer Meeting: Fri 6:30 PM</li>
+                        <li>Youth Groups: Sat 4:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Second Footer with Weather, Date, Bible Verse -->
+            <div class="border-t border-gray-700 pt-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-center justify-center md:justify-start">
+                        <div class="flex items-center">
+                            <div class="weather-icon mr-3" id="weather-icon">
+                                <i class="fas fa-sun text-yellow-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-lg font-medium" id="weather-temp"></div>
+                                <div class="text-sm text-gray-300" id="weather-desc">Loading...</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-lg font-medium" id="current-date"></div>
+                        <div class="text-sm text-gray-300" id="current-time"></div>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <div class="bible-quote text-sm italic" id="bible-quote">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Community of Hope Ministries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/weather.js"></script>
+    <script src="../../js/main.js"></script>
+</body>
+</html>
