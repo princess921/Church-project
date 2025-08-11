@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CHMS - Youth Ministry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Top Navigation Bar -->
+    <div class="bg-gray-800 text-white text-sm">
+        <div class="container mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mb-2 md:mb-0">
+                <div class="flex items-center">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    <span class="text-xs sm:text-sm">+1 (555) 123-4567</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-envelope mr-2"></i>
+                    <span class="text-xs sm:text-sm">info@chms.org</span>
+                </div>
+                <div class="flex items-center space-x-3 ml-0 md:ml-4">
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <div class="relative">
+                    <select class="bg-gray-700 text-white px-2 py-1 rounded text-xs focus:outline-none">
+                        <option>English</option>
+                        <option>Español</option>
+                        <option>Français</option>
+                        <option>中文</option>
+                    </select>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="hover:text-gray-300 text-xs sm:text-sm">Login</a>
+                    <span class="text-gray-400">|</span>
+                    <a href="#" class="hover:text-gray-300 text-xs sm:text-sm">Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex items-center">
+            <div class="text-2xl font-bold text-gray-800">CHMS</div>
+            <div class="hidden md:flex flex-grow justify-center space-x-8">
+                <a href="../../index.html" class="text-gray-700 hover:text-blue-600 font-medium">Home</a>
+                <div class="relative js-dropdown">
+                    <button class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                        About <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="absolute hidden dropdown-content bg-white shadow-md rounded-md mt-1 py-2 w-48 z-50">
+                        <a href="../about/history.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Our History</a>
+                        <a href="../about/beliefs.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Our Beliefs</a>
+                        <a href="../about/leadership.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Leadership</a>
+                        <a href="../about/mission.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Mission & Vision</a>
+                    </div>
+                </div>
+                <div class="relative js-dropdown">
+                    <button class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                        Activities <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="absolute hidden dropdown-content bg-white shadow-md rounded-md mt-1 py-2 w-48 z-50">
+                        <a href="./youth-ministry.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Youth Ministry</a>
+                        <a href="./womens-fellowship.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Women's Fellowship</a>
+                        <a href="./mens-ministry.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Men's Ministry</a>
+                        <a href="./community-outreach.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Community Outreach</a>
+                        <a href="./bible-study-groups.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Bible Study Groups</a>
+                    </div>
+                </div>
+                <div class="relative js-dropdown">
+                    <button class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+                        Sermons <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </button>
+                    <div class="absolute hidden dropdown-content bg-white shadow-md rounded-md mt-1 py-2 w-48 z-50">
+                        <a href="../sermons/index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Video Sermons</a>
+                        <a href="../sermons/index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Audio Sermons</a>
+                        <a href="../sermons/index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Sermon Books</a>
+                        <a href="pages/sermons/index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Sermon Series</a>
+                    </div>
+                </div>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Give</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+            </div>
+            <div class="md:hidden ml-auto">
+                <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Section -->
+    <main class="container mx-auto px-4 py-12">
+        <h1 class="text-4xl font-bold text-center my-10">Youth Ministry: Growing in Faith, Fun, and Fellowship</h1>
+        
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">Welcome to CHMS Youth!</h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-8 mb-8">
+                <div class="md:w-1/2 mb-6 md:mb-0">
+                    <img src="https://via.placeholder.com/600x400?text=Youth+Group+Activity" alt="Youth Group Activity" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <p class="text-lg text-gray-700 mb-4">Our Youth Ministry at Community of Hope Ministries is a vibrant and dynamic community designed for teenagers (ages 13-18) to grow in their faith, build lasting friendships, and discover their unique purpose in Christ. We believe in creating a safe, engaging, and supportive environment where young people can explore their questions, deepen their understanding of God's Word, and experience His love in tangible ways.</p>
+                    <p class="text-lg text-gray-700">We are committed to empowering the next generation to live out their faith boldly, make a positive impact in their schools and communities, and become passionate followers of Jesus.</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse items-center md:space-x-reverse md:space-x-8">
+                <div class="md:w-1/2 mb-6 md:mb-0">
+                    <img src="https://via.placeholder.com/600x400?text=Youth+Worship+Session" alt="Youth Worship Session" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Vision for Youth</h3>
+                    <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                        <li><strong>Discipleship:</strong> Guiding youth to develop a personal relationship with Jesus Christ and to understand biblical truths that shape their worldview.</li>
+                        <li><strong>Community:</strong> Fostering a sense of belonging, acceptance, and genuine friendship among peers and with adult mentors.</li>
+                        <li><strong>Service:</strong> Equipping youth to serve others, both within the church and in the wider community, demonstrating Christ's love through action.</li>
+                        <li><strong>Leadership:</strong> Identifying and nurturing leadership potential, providing opportunities for youth to take ownership of their faith and influence their peers positively.</li>
+                        <li><strong>Fun:</strong> Creating exciting and memorable experiences that make learning about faith enjoyable and relevant to their lives.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Programs & Activities</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Activity Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/400x300?text=Weekly+Gatherings" alt="Weekly Youth Gatherings" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-blue-600 mb-2">Weekly Youth Gatherings</h3>
+                        <p class="text-gray-700 text-sm">Join us every [Day of Week, e.g., Wednesday] at [Time, e.g., 7:00 PM] for an evening of worship, relevant Bible study, small group discussions, and fun activities.</p>
+                    </div>
+                </div>
+                
+                <!-- Activity Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/400x300?text=Youth+Camps" alt="Youth Camps & Retreats" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-blue-600 mb-2">Youth Camps & Retreats</h3>
+                        <p class="text-gray-700 text-sm">Exciting camps and retreats designed to provide immersive spiritual experiences, team-building challenges, and unforgettable memories.</p>
+                    </div>
+                </div>
+
+                <!-- Activity Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/400x300?text=Service+Projects" alt="Service Projects" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-blue-600 mb-2">Service Projects</h3>
+                        <p class="text-gray-700 text-sm">Participate in various service projects, from local community clean-ups to supporting food drives and assisting elderly members of our church.</p>
+                    </div>
+                </div>
+
+                <!-- Activity Card 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/400x300?text=Social+Events" alt="Social Events & Outings" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-blue-600 mb-2">Social Events & Outings</h3>
+                        <p class="text-gray-700 text-sm">Our calendar is packed with social events like game nights, movie outings, sports activities, and more. Build friendships in a positive environment!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center mt-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">Get Involved!</h2>
+            <p class="text-lg text-gray-700 mb-6">Ready to join the CHMS Youth family? We'd love to have you! Simply show up to one of our weekly gatherings, or contact our Youth Pastor for more information.</p>
+            <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">Contact Youth Ministry</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white pt-12 pb-6 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CHMS</h3>
+                    <p class="text-gray-300">Community of Hope Ministries is a place of worship, fellowship, and spiritual growth for all people.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="../../index.html" class="text-gray-300 hover:text-white">Home</a></li>
+                        <li><a href="../about/index.html" class="text-gray-300 hover:text-white">About Us</a></li>
+                        <li><a href="./index.html" class="text-gray-300 hover:text-white">Ministries</a></li>
+                        <li><a href="../sermons/index.html" class="text-gray-300 hover:text-white">Sermons</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white">Events</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+                    <address class="text-gray-300 not-italic">
+                        <p class="mb-2">123 Faith Avenue</p>
+                        <p class="mb-2">Achimota, Accra</p>
+                        <p class="mb-2">Phone: (555) 123-4567</p>
+                        <p>Email: info@chms.org</p>
+                    </address>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Service Times</h3>
+                    <ul class="space-y-2">
+                        <li>Sunday Worship: 10:00 AM</li>
+                        <li>Bible Study: Wed 7:00 PM</li>
+                        <li>Prayer Meeting: Fri 6:30 PM</li>
+                        <li>Youth Groups: Sat 4:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Second Footer with Weather, Date, Bible Verse -->
+            <div class="border-t border-gray-700 pt-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-center justify-center md:justify-start">
+                        <div class="flex items-center">
+                            <div class="weather-icon mr-3" id="weather-icon">
+                                <i class="fas fa-sun text-yellow-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-lg font-medium" id="weather-temp"></div>
+                                <div class="text-sm text-gray-300" id="weather-desc">Loading...</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-lg font-medium" id="current-date"></div>
+                        <div class="text-sm text-gray-300" id="current-time"></div>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <div class="bible-quote text-sm italic" id="bible-quote">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Community of Hope Ministries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/weather.js"></script>
+    <script src="../../js/main.js"></script>
+</body>
+</html>
